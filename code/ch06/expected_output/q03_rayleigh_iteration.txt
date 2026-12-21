@@ -1,0 +1,4 @@
+k=1: Rayleigh quotient = 4.333333333333334, error = 4.0e-01
+k=2: Rayleigh quotient = 4.707417179712695, error = 2.5e-02
+k=3: Rayleigh quotient = 4.732046272438819, error = 4.5e-06
+k=4: Rayleigh quotient = 4.732050807568877, error = 0.0e+00

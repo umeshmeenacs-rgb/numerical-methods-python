@@ -1,0 +1,3 @@
+gradient descent: w = [-0.9937  2.4938  1.9172], loss 0.135058, 1420 iterations
+Newton's method : w = [-0.9937  2.4938  1.9173], loss 0.135058, 9 iterations
+training accuracy: 95.0%

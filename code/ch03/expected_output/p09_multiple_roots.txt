@@ -1,0 +1,15 @@
+Ordinary Newton (m = 1): error is only halved each step
+   1  x = 1.555555555556   error = 5.56e-01
+   2  x = 1.297906602254   error = 2.98e-01
+   3  x = 1.155390199214   error = 1.55e-01
+   4  x = 1.079562210414   error = 7.96e-02
+   5  x = 1.040288435171   error = 4.03e-02
+   6  x = 1.020276809787   error = 2.03e-02
+   7  x = 1.010172323431   error = 1.02e-02
+   8  x = 1.005094741093   error = 5.09e-03
+Modified Newton (m = 2): fast again
+   1  x = 1.111111111111   error = 1.11e-01
+   2  x = 1.001949317739   error = 1.95e-03
+   3  x = 1.000000632690   error = 6.33e-07
+   4  x = 1.000000000000   error = 6.66e-14
+   5  x = 1.000000000000   error = 0.00e+00

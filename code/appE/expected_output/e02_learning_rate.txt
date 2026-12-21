@@ -1,0 +1,8 @@
+  eta     iterations to |w| < 1e-6     final |w|
+ 0.010                         1375         9.963e-07
+ 0.050                          270         9.669e-07
+ 0.100                          132         9.120e-07
+ 0.180                           70         9.413e-07
+ 0.199                         1375         9.963e-07
+ 0.210                     diverged         1.004e+06
+Fastest: eta = 2/(lambda_min + lambda_max) = 0.1818

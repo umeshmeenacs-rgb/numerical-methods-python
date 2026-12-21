@@ -1,0 +1,6 @@
+After  1 QR steps, diagonal = [2.8      2.342857 0.857143], largest off-diagonal = 7.5e-01
+After  2 QR steps, diagonal = [3.142857 2.248447 0.608696], largest off-diagonal = 5.6e-01
+After  5 QR steps, diagonal = [3.400884 2.013317 0.5858  ], largest off-diagonal = 1.4e-01
+After 10 QR steps, diagonal = [3.41415  2.000064 0.585786], largest off-diagonal = 9.5e-03
+After 30 QR steps, diagonal = [3.414214 2.       0.585786], largest off-diagonal = 2.2e-07
+Exact eigenvalues: 2+sqrt2, 2, 2-sqrt2 = [3.414214 2.       0.585786]

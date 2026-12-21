@@ -1,0 +1,5 @@
+true weights      : [ 2.   1.5 -0.8]
+normal equations  : [ 2.25826  1.47438 -0.83926]
+lstsq (QR / SVD)  : [ 2.25826  1.47438 -0.83926]
+gradient descent  : [ 2.25826  1.47438 -0.83926]  after 12234 iterations
+condition number of X^T X: 276.5

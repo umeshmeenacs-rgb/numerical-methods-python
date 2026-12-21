@@ -1,0 +1,6 @@
+normal equations: [1.32     1.037143]
+QR              : [1.32     1.037143]
+np.linalg.lstsq : [1.32     1.037143]
+
+cond(A)     = 3.79e+06
+cond(A^T A) = 1.44e+13  (about the square)

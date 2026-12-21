@@ -1,0 +1,3 @@
+estimated cooling constant k = 0.05247 per minute
+numerical: tea reaches 60 C after 11.797 minutes
+exact    : t = ln(65/35)/k = 11.797 minutes

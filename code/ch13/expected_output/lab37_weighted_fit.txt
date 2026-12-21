@@ -1,0 +1,2 @@
+ordinary (a, b): [0.96 2.07]
+weighted (a, b): [1.0549 1.942 ]

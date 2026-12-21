@@ -1,0 +1,7 @@
+iteration   1: best point [2.7    0.5375], f = 1.14e+01
+iteration   6: best point [-0.075     0.978125], f = 5.33e+00
+iteration  11: best point [-0.169629  1.273767], f = 3.48e+00
+iteration  21: best point [0.855814 1.995128], f = 2.09e-02
+iteration  31: best point [1.002585 2.001752], f = 1.90e-05
+iteration  78: best point [1. 2.], f = 8.38e-18
+function evaluations: 151

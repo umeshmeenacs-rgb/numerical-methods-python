@@ -1,0 +1,7 @@
+L =
+ [[2. 0. 0.]
+ [1. 3. 0.]
+ [1. 2. 4.]]
+L @ L.T equals A: True
+NumPy's cholesky agrees: True
+Solution of A x = b: [1. 1. 1.]

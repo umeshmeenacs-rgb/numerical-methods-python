@@ -1,0 +1,6 @@
+Covariance matrix:
+ [[48.944 44.524]
+ [44.524 55.636]]
+Eigenvalues (variances along principal axes): [96.94  7.64]
+Share of variance explained by first component: 92.7%
+First principal direction: [0.6801 0.7331]

@@ -1,0 +1,8 @@
+a                            = 5.665   (normalised: 0.5665 x 10^1)
+b                            = 0.05556   (normalised: 0.5556 x 10^-1)
+a + b                        = 5.721   (normalised: 0.5721 x 10^1)
+a - b                        = 5.609   (normalised: 0.5609 x 10^1)
+a * b                        = 0.3147   (normalised: 0.3147 x 10^0)
+a / b                        = 102.0   (normalised: 0.1020 x 10^3)
+
+(1000 + 0.4) + 0.4 = 1000   but   1000 + (0.4 + 0.4) = 1001

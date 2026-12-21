@@ -1,0 +1,2 @@
+Mode 1: omega =  29.369 rad/s, f =  4.674 Hz, shape = [-0.5687 -1.    ]
+Mode 2: omega =  68.099 rad/s, f = 10.838 Hz, shape = [-1.      0.7583]

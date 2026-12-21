@@ -1,0 +1,2 @@
+degree 1: R^2 = 0.9736, RMSE = 0.2918, standard error = 0.3574
+degree 2: R^2 = 0.9750, RMSE = 0.2840, standard error = 0.4017

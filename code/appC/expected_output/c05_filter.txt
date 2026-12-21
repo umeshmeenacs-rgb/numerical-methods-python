@@ -1,0 +1,4 @@
+cut-off   5 Hz: RMS error 0.2864  (noisy signal: 0.3975)
+cut-off  10 Hz: RMS error 0.0678  (noisy signal: 0.3975)
+cut-off  20 Hz: RMS error 0.0939  (noisy signal: 0.3975)
+cut-off  50 Hz: RMS error 0.1272  (noisy signal: 0.3975)

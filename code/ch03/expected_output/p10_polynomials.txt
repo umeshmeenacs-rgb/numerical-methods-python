@@ -1,0 +1,10 @@
+p(2) and p'(2) by Horner: (-1.0, 10.0)
+Birge-Vieta from x0 = 2:
+  k=1: x = 2.100000000000
+  k=2: x = 2.094568121104
+  k=3: x = 2.094551481698
+  k=4: x = 2.094551481542
+  k=5: x = 2.094551481542
+Deflated quadratic coefficients: [1, 2.094551, 2.387146]
+Its roots (the complex pair): [-1.047276+1.13594j -1.047276-1.13594j]
+np.roots of the cubic       : [ 2.094551+0.j      -1.047276+1.13594j -1.047276-1.13594j]

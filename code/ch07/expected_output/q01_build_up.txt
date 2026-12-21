@@ -1,0 +1,5 @@
+degree 0: 46.0000
+degree 1: adds +8.0000 -> 54.0000
+degree 2: adds +0.6000 -> 54.6000
+degree 3: adds +0.1280 -> 54.7280
+degree 4: adds +0.1248 -> 54.8528

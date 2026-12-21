@@ -1,0 +1,5 @@
+Status: The algorithm converged to the desired accuracy.
+y(0.0) = 4.00000000   exact 4.00000000
+y(0.5) = 1.77777778   exact 1.77777778
+y(1.0) = 1.00000000   exact 1.00000000
+y'(0) = -8.00000000   exact -8

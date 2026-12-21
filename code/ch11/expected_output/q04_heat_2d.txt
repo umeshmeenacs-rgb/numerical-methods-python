@@ -1,0 +1,3 @@
+t = 0.0063: centre =  17.923 C, total heat = 1.5624
+t = 0.0625: centre =   1.821 C, total heat = 0.7239
+t = 0.2500: centre =   0.044 C, total heat = 0.0179

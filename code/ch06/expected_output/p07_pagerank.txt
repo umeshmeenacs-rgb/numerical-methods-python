@@ -1,0 +1,6 @@
+Converged in 56 iterations
+  page C: 0.3941
+  page A: 0.3725
+  page B: 0.1958
+  page D: 0.0375
+Eigenvalues of G: [ 1.   +0.j    -0.425+0.425j -0.425-0.425j  0.   +0.j   ]

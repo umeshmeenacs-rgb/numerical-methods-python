@@ -1,0 +1,5 @@
+after 1 squarings: |roots| ~ 3.741657, 1.870829, 0.857143
+after 2 squarings: |roots| ~ 3.146346, 1.941696, 0.982118
+after 3 squarings: |roots| ~ 3.014443, 1.991425, 0.999494
+after 4 squarings: |roots| ~ 3.000285, 1.999812, 0.999999
+after 5 squarings: |roots| ~ 3.000000, 2.000000, 1.000000

@@ -1,0 +1,4 @@
+x = 0.3927: Hermite cubic = 0.377143, sin x = 0.382683
+x = 0.7854: Hermite cubic = 0.696350, sin x = 0.707107
+x = 1.1781: Hermite cubic = 0.917381, sin x = 0.923880
+By the basis formula at pi/4: 0.69635

@@ -1,0 +1,4 @@
+Disc 1: centre  10.0, radius 1.5 -> [8.5, 11.5]
+Disc 2: centre   8.0, radius 0.5 -> [7.5, 8.5]
+Disc 3: centre   2.0, radius 2.0 -> [0.0, 4.0]
+Eigenvalues: [ 1.9916+0.j 10.1623+0.j  7.8461+0.j]

@@ -1,0 +1,2 @@
+(a) Mesh currents (A): [2.3721 1.1163 1.0465]
+(b) Coefficients a, b, c, d = [1, 5, 3, 4]

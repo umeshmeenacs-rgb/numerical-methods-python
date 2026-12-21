@@ -1,0 +1,4 @@
+Missing hours: [5 8]
+Linear (np.interp): [16.65 21.15]
+Cubic spline      : [16.266 21.094]
+PCHIP (monotone)  : [16.457 21.088]

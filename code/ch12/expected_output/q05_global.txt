@@ -1,0 +1,4 @@
+BFGS from (3.2, -2.1): x = [ 2.9849 -1.9899], f = 12.9344
+BFGS from (0.4, 0.6): x = [-0.     0.995], f = 0.9950
+BFGS from (-4.6, 4.4): x = [-4.9747  2.9849], f = 33.8283
+differential evolution: x = [0. 0.], f = 0.00e+00 (global minimum at the origin)

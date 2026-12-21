@@ -1,0 +1,3 @@
+n = 200000: stored non-zeros = 599998, a full matrix would need 320 GB
+spsolve time 0.101 s, residual 4.4e-15
+CG on n = 2000: 1000 iterations, residual 1.3e-15

@@ -1,0 +1,5 @@
+Mean temperature  : 25.61 deg C
+Hottest month     : Jun 34.1
+Coldest month     : Jan 15.2
+Months above 30 C : ['May', 'Jun', 'Jul']
+Month-to-month change: [ 2.9  5.5  5.8  4.4  0.3 -3.1 -1.1 -0.7 -3.2 -5.3 -4.4]

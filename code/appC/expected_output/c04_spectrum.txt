@@ -1,0 +1,5 @@
+frequency   50.0 Hz, amplitude 1.030
+frequency  120.0 Hz, amplitude 0.532
+frequency  390.0 Hz, amplitude 0.169
+frequency  128.0 Hz, amplitude 0.156
+The two true tones (50 Hz, amplitude 1; 120 Hz, amplitude 0.5) stand out above the noise.

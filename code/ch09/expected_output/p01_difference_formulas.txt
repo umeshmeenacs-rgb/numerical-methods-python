@@ -1,0 +1,6 @@
+     h      forward error   backward error   central error   2nd-derivative error
+  0.1000       1.406e-01        1.315e-01       4.533e-03              2.266e-03
+  0.0500       6.910e-02        6.684e-02       1.133e-03              5.664e-04
+  0.0250       3.426e-02        3.370e-02       2.832e-04              1.416e-04
+  0.0125       1.706e-02        1.692e-02       7.079e-05              3.539e-05
+Halving h: forward/backward errors halve (order 1); central errors quarter (order 2).

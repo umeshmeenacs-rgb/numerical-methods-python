@@ -1,0 +1,6 @@
+     N    matrix DFT (s)    FFT (s)    ratio
+   256         0.00414    0.000016       256   same: True
+   512         0.01538    0.000008      2016   same: True
+  1024         0.05743    0.000011      5215   same: True
+  2048         0.14728    0.000020      7371   same: True
+Operation counts for N = 10^6: N^2 = 1e12, N log2 N = 2e7

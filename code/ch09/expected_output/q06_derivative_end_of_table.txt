@@ -1,0 +1,2 @@
+last backward differences: [1.3395 0.2429 0.0441 0.008 ]
+f'(2.0) ~ 7.3883, exact e^2 = 7.3891

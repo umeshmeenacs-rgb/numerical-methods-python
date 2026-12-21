@@ -1,0 +1,6 @@
+(a) after substitution, Simpson with 40 strips: 1.8090484768
+    quad on the original integral            : 1.8090484758
+(b) quad over [0, inf): 1.5707963268, pi/2 = 1.5707963268
+    truncate integral of e^-x at L =  5: missing tail = 6.7e-03
+    truncate integral of e^-x at L = 10: missing tail = 4.5e-05
+    truncate integral of e^-x at L = 20: missing tail = 2.1e-09

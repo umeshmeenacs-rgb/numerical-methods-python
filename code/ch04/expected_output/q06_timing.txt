@@ -1,0 +1,7 @@
+    n     time (s)   time ratio (n doubled)
+   250      0.0006
+   500      0.0033      5.4
+  1000      0.0225      6.9
+  2000      0.1439      6.4
+For large n the ratio approaches 8 = 2^3 (cost grows like n^3), although caching
+and multithreading make small sizes faster than the n^3 law predicts.

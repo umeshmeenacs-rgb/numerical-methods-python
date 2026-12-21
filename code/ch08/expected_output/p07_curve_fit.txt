@@ -1,0 +1,4 @@
+K (capacity)   =  999.6791 +/- 7.9977
+r (rate)       =    0.6076 +/- 0.0207
+t0 (midpoint)  =    9.9737 +/- 0.0668
+True values used to make the data: K = 1000, r = 0.6, t0 = 10

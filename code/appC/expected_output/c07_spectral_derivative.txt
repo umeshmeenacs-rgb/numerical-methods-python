@@ -1,0 +1,3 @@
+N =  8: spectral error 4.3e-03, central difference error 3.4e-01
+N = 16: spectral error 1.8e-07, central difference error 9.4e-02
+N = 32: spectral error 2.9e-15, central difference error 2.6e-02

@@ -1,0 +1,6 @@
+Distance (trapezoidal) = 914.5 m
+Distance (Simpson)     = 921.3 m
+Acceleration (m/s^2) by central differences: [1.24 1.15 0.96 0.75 0.56] ...
+
+quad: integral of exp(-x^2) on [0, inf) = 0.886226925453 (estimated error 7.1e-09)
+exact sqrt(pi)/2                       = 0.886226925453

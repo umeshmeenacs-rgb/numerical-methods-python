@@ -1,0 +1,4 @@
+steps taken: 119
+average step inside the burst (4 < t < 6): 0.0338 (59 steps)
+average step after it      (6 < t < 10): 0.0932 (43 steps)
+peak value of y = 14.2556 at t = 5.29

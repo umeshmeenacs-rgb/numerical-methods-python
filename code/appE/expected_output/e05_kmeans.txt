@@ -1,0 +1,10 @@
+iteration 1: within-cluster sum of squares =   1999.96
+iteration 2: within-cluster sum of squares =   1258.68
+iteration 3: within-cluster sum of squares =    543.65
+iteration 4: within-cluster sum of squares =    464.62
+iteration 5: within-cluster sum of squares =    462.77
+iteration 6: within-cluster sum of squares =    462.77
+final centres:
+[[-0.053 -0.064]
+ [ 1.978  5.033]
+ [ 4.971  0.958]]

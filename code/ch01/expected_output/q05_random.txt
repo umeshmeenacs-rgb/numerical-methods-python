@@ -1,0 +1,4 @@
+5 uniform numbers in [0, 1): [0.774  0.4389 0.8586 0.6974 0.0942]
+5 normal numbers (mean 0, sd 1): [-1.3022  0.1278 -0.3162 -0.0168 -0.853 ]
+5 dice throws: [4 3 2 6 5]
+100000 normal samples: mean = 49.958, sd = 10.038

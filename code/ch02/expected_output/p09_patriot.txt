@@ -1,0 +1,4 @@
+0.1 stored as        : 0.09999990463256836
+Error per 0.1 s tick : 9.537e-08 s
+After 100 hours      : 3600000 ticks, clock error = 0.3433 s
+A Scud moves about 575 m in that time

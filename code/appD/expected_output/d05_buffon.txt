@@ -1,0 +1,2 @@
+needles dropped: 1000000, crossing a line: 635834, fraction 0.63583 (theory 2/pi = 0.63662)
+estimate of pi = 2/fraction = 3.14548

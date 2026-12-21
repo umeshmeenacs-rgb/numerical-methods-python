@@ -1,0 +1,4 @@
+shift 0.0 -> smallest eigenvalue     : 0.5857864376 in 12 iterations
+shift 1.9 -> eigenvalue nearest 1.9  : 2.0000000000 in 7 iterations
+shift 3.5 -> eigenvalue nearest 3.5  : 3.4142135624 in 7 iterations
+All eigenvalues (NumPy): [0.58578644 2.         3.41421356]

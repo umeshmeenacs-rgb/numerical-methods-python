@@ -1,0 +1,1 @@
+root = 0.6566204310 after 5 iterations

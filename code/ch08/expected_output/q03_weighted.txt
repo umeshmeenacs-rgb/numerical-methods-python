@@ -1,0 +1,3 @@
+ordinary least squares : y = 0.1267 + 1.9686 x
+weighted least squares : y = 0.1465 + 1.9418 x
+np.polyfit with w = 1/sigma gives: [0.1465 1.9418]

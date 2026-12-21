@@ -1,0 +1,4 @@
+amplitude  10 deg: period = 2.0099 s  (small-angle formula 2 pi sqrt(L/g) = 2.0061 s)
+amplitude  60 deg: period = 2.1529 s  (small-angle formula 2 pi sqrt(L/g) = 2.0061 s)
+amplitude 120 deg: period = 2.7541 s  (small-angle formula 2 pi sqrt(L/g) = 2.0061 s)
+RK4 (h = 0.01) theta at t = 1 s for 60 deg start: -58.5814 deg

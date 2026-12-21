@@ -1,0 +1,7 @@
+Characteristic polynomial coefficients (lambda^3 + c1 lambda^2 + ...): [ 1. -6. 10. -4.]
+Roots: [0.585786 2.       3.414214]
+det(A) = (-1)^n c_n = 4.0
+A^-1 =
+ [[0.75 0.5  0.25]
+ [0.5  1.   0.5 ]
+ [0.25 0.5  0.75]]

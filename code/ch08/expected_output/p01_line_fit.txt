@@ -1,0 +1,5 @@
+n = 6, sum x = 21.0, sum y = 29.7, sum x^2 = 91.0, sum xy = 122.1
+Best line: y = 1.3200 + 1.0371 x
+Residuals: [ 0.0429 -0.2943  0.3686 -0.2686  0.3943 -0.2429]  sum = -0.0
+Sum of squared residuals: 0.5109
+np.polyfit (degree 1) gives slope, intercept = [1.0371 1.32  ]

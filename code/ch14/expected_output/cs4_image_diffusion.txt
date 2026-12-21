@@ -1,0 +1,4 @@
+noisy image          : RMS error 0.2500
+after  5 heat steps  : RMS error 0.0779
+after 20 heat steps  : RMS error 0.0880
+after 80 heat steps  : RMS error 0.1205

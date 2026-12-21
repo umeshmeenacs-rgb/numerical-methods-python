@@ -1,0 +1,4 @@
+Euler          : stable on the negative real axis for -2.000 <= z <= 0
+Heun (RK2)     : stable on the negative real axis for -2.000 <= z <= 0
+RK4            : stable on the negative real axis for -2.785 <= z <= 0
+backward Euler : stable for every z < 0 (A-stable)

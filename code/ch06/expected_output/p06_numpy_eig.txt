@@ -1,0 +1,7 @@
+eigh eigenvalues: [1.854897 3.476024 6.669079]
+V^T V = I ? True
+trace(A) = sum of eigenvalues: 12.0 = 12.0
+det(A) = product of eigenvalues: 43.0 = 43.0
+
+Companion matrix eigenvalues: [ 2.094551+0.j      -1.047276+1.13594j -1.047276-1.13594j]
+np.roots([1, 0, -2, -5])    : [ 2.094551+0.j      -1.047276+1.13594j -1.047276-1.13594j]

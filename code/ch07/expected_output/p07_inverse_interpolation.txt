@@ -1,0 +1,3 @@
+y values: [-1.       -0.484875  0.061     0.638375]
+x where y = 0 (inverse interpolation): 2.09455235
+True root (Chapter 3)                : 2.09455148

@@ -1,0 +1,7 @@
+F_AB  =   5.0000 kN  tension
+F_AC  =  -7.0711 kN  compression
+F_BC  =  -7.0711 kN  compression
+Ax    =   0.0000 kN
+Ay    =   5.0000 kN
+By    =   5.0000 kN
+condition number of the system: 4.07

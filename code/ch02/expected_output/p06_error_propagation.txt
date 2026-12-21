@@ -1,0 +1,7 @@
+Area          = 5400.0 m^2
+Error bound   = 16.50 m^2  (relative 3.06e-03)
+Sum of relative errors dL/L + dW/W = 3.06e-03
+Smallest/largest possible area: 5383.51, 5416.51
+Largest actual deviation      : 16.51 m^2
+
+Perimeter = 330.0 m with error bound 0.4 m

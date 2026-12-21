@@ -1,0 +1,1 @@
+integral = 0.2942255349, exact = 0.2942255349, subdivisions tested = 219

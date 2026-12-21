@@ -1,0 +1,7 @@
+3 x 3 interior points, converged in 25 sweeps:
+[[42.8571 52.6786 42.8571]
+ [18.75   25.     18.75  ]
+ [ 7.1429  9.8214  7.1429]]
+
+19 x 19 interior points: 554 sweeps, centre temperature = 25.0000 deg C
+(The exact centre value for the continuous plate is 25 deg C by symmetry.)

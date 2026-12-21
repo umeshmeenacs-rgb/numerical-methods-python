@@ -1,0 +1,6 @@
+forward  (large to small): 1.644725323   error = 2.08e-04
+backward (small to large): 1.644932985   error = 8.15e-08
+Kahan, forward order     : 1.644933105   error = 3.77e-08
+true partial sum         : 1.644933067
+
+Adding 0.1 one million times in float32: 100958.3438 (should be 100000)

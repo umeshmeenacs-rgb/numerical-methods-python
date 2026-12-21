@@ -1,0 +1,3 @@
+Stirling, x = 28 (p = -0.4): y = 47691.8256
+Bessel,   x = 32 (p = 0.4): y = 46744.0800
+Full interpolating polynomial: y(28) = 47691.8256, y(32) = 46743.6096

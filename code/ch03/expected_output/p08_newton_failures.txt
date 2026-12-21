@@ -1,0 +1,4 @@
+(a) cycle      : [0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0]
+(b) divergence : [1.5, -1.69, 2.32, -5.11, 32.3, -1575.32]
+    from x0=1.0: ['1.00e+00', '-5.71e-01', '1.17e-01', '-1.06e-03', '7.96e-10', '0.00e+00']
+(c) f'(x0) = 0  : division by zero, the tangent never meets the axis

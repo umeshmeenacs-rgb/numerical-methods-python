@@ -1,0 +1,2 @@
+divided difference coefficients: [22.   8.   6.  -1.6]
+f(3) = 53.2000

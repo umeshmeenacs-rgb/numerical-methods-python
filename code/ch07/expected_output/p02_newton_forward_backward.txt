@@ -1,0 +1,3 @@
+Forward : population in 1895 = 54.8528 thousand  (p = 0.4)
+Backward: population in 1925 = 96.8368 thousand  (p = -0.6)
+Forward formula at 1925 gives the same polynomial: 96.8368

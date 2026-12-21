@@ -1,0 +1,8 @@
+Nodes and weights on [-1, 1]:
+  n=2: nodes [-0.57735  0.57735], weights [1. 1.]
+  n=3: nodes [-0.774597  0.        0.774597], weights [0.555556 0.888889 0.555556]
+2-point Gauss: 0.7868852459   error = 1.49e-03
+3-point Gauss: 0.7852670350   error = 1.31e-04
+4-point Gauss: 0.7854029763   error = 4.81e-06
+5-point Gauss: 0.7853981600   error = 3.43e-09
+6-point Gauss: 0.7853981528   error = 1.06e-08

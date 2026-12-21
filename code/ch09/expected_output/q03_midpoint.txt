@@ -1,0 +1,7 @@
+   n    midpoint error   trapezoid error   ratio
+   2        7.774e-03         1.545e-02    1.99
+   4        1.923e-03         3.840e-03    2.00
+   8        4.794e-04         9.585e-04    2.00
+  16        1.198e-04         2.395e-04    2.00
+The midpoint error is about half the trapezoid error and of opposite sign,
+so (2M + T)/3 is Simpson's rule: 0.7468261205 (exact 0.7468241328)

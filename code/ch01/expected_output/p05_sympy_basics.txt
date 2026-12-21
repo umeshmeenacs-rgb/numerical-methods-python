@@ -1,0 +1,6 @@
+f(x)          = exp(x)*sin(x)
+f'(x)         = sqrt(2)*exp(x)*sin(x + pi/4)
+integral of f = -sqrt(2)*exp(x)*cos(x + pi/4)/2
+Taylor series = 1 + x + x**2/2 + x**3/6 + x**4/24 + O(x**5)
+Roots of x^2 - 2 = [-sqrt(2), sqrt(2)]
+f'(1.0) numerically = 3.756049

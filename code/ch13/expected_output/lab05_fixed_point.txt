@@ -1,0 +1,1 @@
+root = 0.739086 after 34 iterations, |g'(root)| = 0.6736

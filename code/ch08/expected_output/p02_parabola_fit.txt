@@ -1,0 +1,7 @@
+Normal equations matrix:
+ [[  5.  10.  30.]
+ [ 10.  30. 100.]
+ [ 30. 100. 354.]]
+Right-hand side: [ 16.9  47.1 156.3]
+Best parabola: y = 0.96286 + 0.84429 x + 0.12143 x^2
+np.polyfit agrees: [0.96286 0.84429 0.12143]

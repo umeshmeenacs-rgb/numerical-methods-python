@@ -1,0 +1,2 @@
+P2(1.5) = 0.382534, ln 1.5 = 0.405465, actual error = 0.022931
+node polynomial |(x-1)(x-2)(x-3)| = 0.375, error bound = 0.125000

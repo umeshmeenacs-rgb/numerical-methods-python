@@ -1,0 +1,4 @@
+dosing every 8 h: peak 12.79 mg/L, trough 5.03 mg/L on day 3
+area under the curve on day 3 (trapezoidal rule): 220.6 mg h/L
+theory: average level = dose/(V ke tau) = 9.19 mg/L; computed average = 9.19 mg/L
+dosing interval giving a 4 mg/L trough: 9.03 h

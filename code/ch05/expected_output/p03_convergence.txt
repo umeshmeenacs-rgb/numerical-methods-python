@@ -1,0 +1,3 @@
+good order: diagonally dominant = True , rho(Jacobi) = 0.2847, rho(Gauss-Seidel) = 0.0447
+bad order : diagonally dominant = False, rho(Jacobi) = 7.1120, rho(Gauss-Seidel) = 49.2797
+Predicted iterations for 6 digits: Jacobi ~ 11.0, Gauss-Seidel ~ 4.4

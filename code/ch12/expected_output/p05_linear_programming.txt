@@ -1,0 +1,7 @@
+ corner (x, y)      profit
+(  0.00,   0.00)          0
+(  0.00,  25.00)      17500
+( 20.00,  15.00)      18500
+( 35.00,   0.00)      14000
+
+linprog: make 20 chairs and 15 tables, profit Rs 18,500

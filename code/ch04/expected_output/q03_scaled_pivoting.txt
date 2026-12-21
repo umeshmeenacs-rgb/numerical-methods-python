@@ -1,0 +1,4 @@
+Partial pivoting compares |30.00| with |5.291| -> keeps row 1 as pivot row
+   x = -10, y = 1.001
+Scaled pivoting compares 30.00/591400 = 0.00005073 with 5.291/6.130 = 0.8631 -> swaps the rows
+   x = 10, y = 1

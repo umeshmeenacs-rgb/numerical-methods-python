@@ -1,0 +1,3 @@
+integral of sqrt(x) on [0,1] = 0.6666666666 (exact 2/3), error 2.6e-11
+function evaluations: 317, accepted intervals: 79
+smallest interval width: 5.820766091346741e-11  largest: 0.125

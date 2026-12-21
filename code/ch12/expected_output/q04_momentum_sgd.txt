@@ -1,0 +1,4 @@
+plain gradient descent (lr 0.09)       : 82 steps
+with momentum (lr 0.05, beta 0.6)      : 58 steps
+SGD after 20000 single-point steps: a = 3.038, b = 1.973  (data made with a = 3, b = 2)
+least squares on all points       : [2.999 1.998]

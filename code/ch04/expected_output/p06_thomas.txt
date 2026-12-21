@@ -1,0 +1,2 @@
+Thomas solution : [3. 5. 6. 6. 5. 3.]
+Full solver     : [3. 5. 6. 6. 5. 3.]

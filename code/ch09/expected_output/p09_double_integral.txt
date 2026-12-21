@@ -1,0 +1,5 @@
+2-D trapezoid n= 4: 0.55202537   error = 5.72e-03
+2-D trapezoid n= 8: 0.55631552   error = 1.43e-03
+2-D trapezoid n=16: 0.55738856   error = 3.58e-04
+2-D trapezoid n=32: 0.55765685   error = 8.94e-05
+dblquad              : 0.55774629

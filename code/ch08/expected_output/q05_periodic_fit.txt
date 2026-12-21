@@ -1,0 +1,3 @@
+T = 25.608 + -8.464 cos + 2.149 sin
+mean = 25.61 C, amplitude = 8.73 C, warmest about month index 5.53 (0 = Jan)
+RMSE = 1.733 C, R^2 = 0.9270

@@ -1,0 +1,6 @@
+gradient check: back-propagation -2.06700780, central difference -2.06700780
+step     1: mean squared error 0.904734
+step    10: mean squared error 0.342376
+step   100: mean squared error 0.022466
+step  1000: mean squared error 0.003394
+step  5000: mean squared error 0.000646

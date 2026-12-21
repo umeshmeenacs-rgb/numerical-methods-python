@@ -1,0 +1,7 @@
+principal directions (rows):
+[[ 0.8551  0.5185  0.0012]
+ [ 0.5184 -0.855   0.0142]
+ [-0.0083  0.0115  0.9999]]
+variance along each       : [12.4851  0.257   0.1379]
+fraction of variance      : [0.9693 0.02   0.0107]
+keeping 1 of 3 components keeps 96.9% of the variance; RMS reconstruction error 0.3625

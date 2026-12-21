@@ -1,0 +1,4 @@
+Fraction of starting points that reach root 1: 0.345
+Fraction of starting points that reach root 2: 0.327
+Fraction of starting points that reach root 3: 0.327
+(By symmetry each root attracts one third of the plane, but the boundaries are fractal.)

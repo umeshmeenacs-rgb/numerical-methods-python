@@ -1,0 +1,4 @@
+a + b = 5.8520, absolute error <= 0.0055
+a - b = 0.4320, absolute error <= 0.0055  (relative 1.27%)
+a * b = 8.51482, relative error <= 0.00200, absolute <= 0.01707
+b / c = 220.325, relative error <= 0.00591, absolute <= 1.302

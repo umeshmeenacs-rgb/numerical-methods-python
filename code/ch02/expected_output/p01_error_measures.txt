@@ -1,0 +1,8 @@
+ approximation    abs error    rel error    % error  sig. digits
+          3.14    1.593e-03    5.070e-04    0.05070            3
+          22/7    1.264e-03    4.025e-04    0.04025            3
+        3.1416    7.346e-06    2.338e-06    0.00023            5
+       355/113    2.668e-07    8.491e-08    0.00001            7
+
+1 m rod measured as 0.99 m       abs = 0.01   rel = 1.0e-02
+10 km road measured 1 cm short   abs = 0.01   rel = 1.0e-06

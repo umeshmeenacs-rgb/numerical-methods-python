@@ -1,0 +1,3 @@
+Nominal volume       : 4188.79 cm^3
+Largest deviation    : 63.15 cm^3  (first-order bound 62.83; the r^2 and r^3 terms add a little)
+Standard deviation   : 36.23 cm^3  (typical error is much smaller than the bound)

@@ -1,0 +1,2 @@
+Maximum deflection (finite differences) = 5.0867 mm at x = 2.50 m
+Beam theory formula 5 w L^4 / (384 E I)  = 5.0863 mm

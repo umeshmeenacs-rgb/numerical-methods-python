@@ -1,0 +1,7 @@
+        N     estimate of pi     error    error*sqrt(N)
+      100       3.120000    0.021593      0.216
+     1000       3.172000    0.030407      0.962
+    10000       3.139200    0.002393      0.239
+   100000       3.151480    0.009887      3.127
+  1000000       3.142368    0.000775      0.775
+The error falls like 1/sqrt(N): 100 times more darts give only 10 times more accuracy.

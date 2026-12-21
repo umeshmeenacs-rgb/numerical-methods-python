@@ -1,0 +1,3 @@
+x = 1.25: Hermite = 0.225492, ln x = 0.223144, error = 2.3e-03
+x = 1.5: Hermite = 0.409074, ln x = 0.405465, error = 3.6e-03
+x = 1.75: Hermite = 0.561405, ln x = 0.559616, error = 1.8e-03

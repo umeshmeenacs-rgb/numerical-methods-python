@@ -1,0 +1,8 @@
+Integral of 1/(1+x^2) from 0 to 1 = pi/4 = 0.7853981634
+Trapezoidal  n= 6: 0.7842407666   error = 1.16e-03
+Simpson 1/3  n= 6: 0.7853979452   error = 2.18e-07
+Simpson 3/8  n= 6: 0.7853958624   error = 2.30e-06
+Boole        n=12: 0.7853981744   error = 1.10e-08
+Weddle       n= 6: 0.7853996115   error = 1.45e-06
+
+So pi is about 4 x Simpson = 3.14159178

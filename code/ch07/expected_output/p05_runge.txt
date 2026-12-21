@@ -1,0 +1,5 @@
+  n   max error (equally spaced)   max error (Chebyshev points)
+  5                     0.4327                       0.5559
+ 10                     1.9156                       0.1092
+ 15                     2.1076                       0.0831
+ 20                    59.8223                       0.0153

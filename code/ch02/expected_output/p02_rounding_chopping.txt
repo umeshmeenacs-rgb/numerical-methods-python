@@ -1,0 +1,12 @@
+x = 0.6666666667
+   n=3: chopped = 0.666        error = 6.67e-04   rounded = 0.667        error = 3.33e-04
+   n=5: chopped = 0.66666      error = 6.67e-06   rounded = 0.66667      error = 3.33e-06
+x = 3.141592654
+   n=3: chopped = 3.14         error = 1.59e-03   rounded = 3.14         error = 1.59e-03
+   n=5: chopped = 3.1415       error = 9.27e-05   rounded = 3.1416       error = 7.35e-06
+x = 2.718281828
+   n=3: chopped = 2.71         error = 8.28e-03   rounded = 2.72         error = 1.72e-03
+   n=5: chopped = 2.7182       error = 8.18e-05   rounded = 2.7183       error = 1.82e-05
+x = 123456.789
+   n=3: chopped = 123000       error = 4.57e+02   rounded = 123000       error = 4.57e+02
+   n=5: chopped = 123450       error = 6.79e+00   rounded = 123460       error = 3.21e+00

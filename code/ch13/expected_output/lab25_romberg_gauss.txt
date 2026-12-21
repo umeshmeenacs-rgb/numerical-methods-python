@@ -1,0 +1,2 @@
+Romberg integral of exp(-x^2) on [0,1] = 0.746824
+3-point Gauss integral of 1/x on [1,2] = 0.693122, ln 2 = 0.693147

@@ -1,0 +1,3 @@
+s = 0.4, t = 0.4
+bilinear value at T = 104.0, a = 400.0: 50.8160
+RegularGridInterpolator: 50.816

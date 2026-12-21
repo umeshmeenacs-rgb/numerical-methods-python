@@ -1,0 +1,2 @@
+(a) IRR = 15.238 % per year   (NPV at IRR = -1.18e-07)
+(b) The ball sinks to a depth of 0.11341 m (56.7 % of its diameter)

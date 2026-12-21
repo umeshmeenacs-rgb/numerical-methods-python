@@ -1,0 +1,2 @@
+u after two steps: [0.     0.3536 0.5    0.3536 0.    ]
+LP optimum x = 10.0, y = 5.0, value = 55.0

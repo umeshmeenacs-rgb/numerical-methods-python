@@ -1,0 +1,6 @@
+learning rate 0.010: converged in 833 steps to (4.91e-07, 1.88e-81)
+learning rate 0.050: converged in 160 steps to (4.77e-07, 0.00e+00)
+learning rate 0.090: converged in 85 steps to (4.72e-07, -5.79e-09)
+learning rate 0.099: converged in 833 steps to (1.50e-79, -4.91e-08)
+learning rate 0.101: DIVERGED after 1163 steps
+Theory: converges only if learning rate < 2 / (largest eigenvalue of the Hessian) = 2/20 = 0.1

@@ -1,0 +1,4 @@
+sampling at 50 Hz (Nyquist limit 25.0 Hz): apparent frequency 9.0 Hz
+sampling at 20 Hz (Nyquist limit 10.0 Hz): apparent frequency 9.0 Hz
+sampling at 10 Hz (Nyquist limit  5.0 Hz): apparent frequency 1.0 Hz
+sampling at  8 Hz (Nyquist limit  4.0 Hz): apparent frequency 1.0 Hz

@@ -1,0 +1,4 @@
+Nelder-Mead : x = [1. 1.], f = 5.83e-22, function evaluations = 249, iterations = 132
+BFGS        : x = [1. 1.], f = 4.35e-25, function evaluations = 41, iterations = 34
+Newton-CG   : x = [1. 1.], f = 1.32e-19, function evaluations = 107, iterations = 85
+True minimum: (1, 1) with f = 0

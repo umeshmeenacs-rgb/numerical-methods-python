@@ -1,0 +1,6 @@
+      N     estimate     std. error    true error
+    100   0.760648   0.019562     0.013824
+   1000   0.743457   0.006428     0.003367
+  10000   0.747336   0.002026     0.000512
+ 100000   0.746292   0.000636     0.000532
+About 95% of the time the true error is below 2 standard errors.

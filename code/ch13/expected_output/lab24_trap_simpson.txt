@@ -1,0 +1,1 @@
+trapezoidal = 1.410799, Simpson 1/3 = 1.366173, Simpson 3/8 = 1.357081, exact = 1.405648

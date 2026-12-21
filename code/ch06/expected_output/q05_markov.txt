@@ -1,0 +1,7 @@
+month  1: shares = [0.35   0.3667 0.2833]
+month  2: shares = [0.3592 0.3925 0.2483]
+month  6: shares = [0.3662 0.4475 0.1863]
+month 12: shares = [0.3627 0.4683 0.169 ]
+month 60: shares = [0.3611 0.4722 0.1667]
+eigenvector for lambda = 1 : [0.3611 0.4722 0.1667]
+eigenvalues: [1. +0.j 0.7+0.j 0.7-0.j]  |lambda| = [1.  0.7 0.7]

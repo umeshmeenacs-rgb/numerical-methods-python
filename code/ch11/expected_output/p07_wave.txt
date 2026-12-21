@@ -1,0 +1,3 @@
+Courant number c k/h = 1.00: after one period, max |u - u(0)| = 2.08e-17
+Courant number c k/h = 0.80: after one period, max |u - u(0)| = 2.03e-03
+Courant number c k/h = 1.05: after one period, max |u - u(0)| = 1.75e+21

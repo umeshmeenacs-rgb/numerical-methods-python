@@ -1,0 +1,2 @@
+Roots of f where the curve meets the x-axis: -1, 0, 1
+f' is zero at x = +/- 0.5774 (turning points of f)

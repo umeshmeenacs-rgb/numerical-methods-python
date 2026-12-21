@@ -1,0 +1,4 @@
+Loop time       : 0.240 s
+Vectorised time : 0.0076 s
+Same answers?   : True
+NumPy was roughly 32 times faster on this machine

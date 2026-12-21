@@ -1,0 +1,5 @@
+Explicit Euler, h = 0.0019: y(1) = 0.541648   (cos 1 = 0.540302)
+Explicit Euler, h = 0.0021: y(1) = -5.04566e+19   (cos 1 = 0.540302)
+Implicit Euler, h = 0.1 : y(1) = 0.541115
+solve_ivp RK45 : y(1) = 0.541143, function evaluations = 2108
+solve_ivp Radau: y(1) = 0.541143, function evaluations = 316

@@ -1,0 +1,4 @@
+  3 x 3   interior points (    9 unknowns): centre = 25.000000
+ 19 x 19  interior points (  361 unknowns): centre = 25.000000
+ 99 x 99  interior points ( 9801 unknowns): centre = 25.000000
+First row of the 3 x 3 solution: [42.8571 52.6786 42.8571]

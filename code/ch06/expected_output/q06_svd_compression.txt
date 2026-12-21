@@ -1,0 +1,6 @@
+Largest singular values: [44.068 24.002 19.609 14.14  12.929 12.077]
+rank  1: relative error 0.7184, storage 1.7% of the full image
+rank  5: relative error 0.4304, storage 8.4% of the full image
+rank 10: relative error 0.2637, storage 16.7% of the full image
+rank 20: relative error 0.1728, storage 33.5% of the full image
+rank 40: relative error 0.1105, storage 66.9% of the full image

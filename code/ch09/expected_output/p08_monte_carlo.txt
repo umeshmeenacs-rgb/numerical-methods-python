@@ -1,0 +1,7 @@
+       N      estimate of pi     error
+     100         3.360000    2.18e-01
+    1000         3.032000    1.10e-01
+   10000         3.157600    1.60e-02
+  100000         3.147840    6.25e-03
+ 1000000         3.141760    1.67e-04
+Error falls roughly like 1/sqrt(N): 100 times more points, 10 times smaller error.

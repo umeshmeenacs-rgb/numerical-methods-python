@@ -1,0 +1,6 @@
+angle 15 deg: range =  35.53 m  (no air:  45.87 m)
+angle 30 deg: range =  52.61 m  (no air:  79.45 m)
+angle 40 deg: range =  56.13 m  (no air:  90.35 m)
+angle 45 deg: range =  55.78 m  (no air:  91.74 m)
+angle 60 deg: range =  46.90 m  (no air:  79.45 m)
+angles that hit 50 m: 26.537 deg and 56.479 deg
